@@ -1,5 +1,7 @@
 # 30-60-90 day management plan
 
+[Open the interactive leadership checklist](index.html).
+
 A proposed onboarding and execution framework for a management role in service, logistics, workplace, customer or business operations. Adjust it to the employer's goals, policies, staffing and authority.
 
 | Period | Priorities | Deliverables | Evidence of completion |
@@ -15,3 +17,5 @@ A proposed onboarding and execution framework for a management role in service, 
 - Monthly: review financial and service outcomes, customer risks and improvement priorities.
 
 The first 90 days should establish trust, accountability, operational visibility and a realistic plan for continuous improvement. This is a proposed plan, not a record of prior employer performance.
+
+The interactive plan contains 12 concrete deliverables, completion tracking, phase exit criteria and a print view. Checklist status is stored in the local browser when storage is available; it is not synchronized across devices or a record of prior performance.

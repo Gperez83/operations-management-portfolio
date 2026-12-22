@@ -12,7 +12,7 @@ My approach is straightforward: define the performance standard, identify the ga
 
 ## Portfolio projects
 
-**Live demos:** [KPI dashboard](https://gperez83.github.io/operations-management-portfolio/) · [Workforce planning](https://gperez83.github.io/operations-management-portfolio/workforce-planning/) · [Process improvement](https://gperez83.github.io/operations-management-portfolio/case-studies/process-improvement.html)
+**Live demos:** [KPI dashboard](https://gperez83.github.io/operations-management-portfolio/) · [Workforce planning](https://gperez83.github.io/operations-management-portfolio/workforce-planning/) · [Process improvement](https://gperez83.github.io/operations-management-portfolio/case-studies/process-improvement.html) · [Dispatch](https://gperez83.github.io/operations-management-portfolio/logistics-optimization/) · [Cost control](https://gperez83.github.io/operations-management-portfolio/budget-cost-control/) · [Leadership plan](https://gperez83.github.io/operations-management-portfolio/leadership-plan/)
 
 | Project | What it demonstrates |
 |---|---|
@@ -20,9 +20,9 @@ My approach is straightforward: define the performance standard, identify the ga
 | [02 — Interactive workforce planning](workforce-planning/index.html) | Forecast coverage requirements, identify staffing gaps, estimate labor cost and compare scheduling scenarios. |
 | [03 — Process improvement case study](case-studies/03-process-improvement.md) | Diagnose service failures, design a controlled pilot, assign accountability and verify improvements. [Browser version](case-studies/process-improvement.html). |
 | [04 — Bilingual shift handoff SOP](sop/shift-handoff.md) | Standardize handoffs, escalation and ownership in English and Spanish. |
-| [05 — Logistics optimization](logistics-optimization/README.md) | Dispatch capacity, resource allocation and exception management. |
-| [06 — Budget and cost control](budget-cost-control/README.md) | Financial variance, operating margin and cost-service tradeoffs. |
-| [07 — 30-60-90 day management plan](leadership-plan/README.md) | Management onboarding, accountability and performance execution. |
+| [05 — Logistics and dispatch management](logistics-optimization/index.html) | Reallocate route capacity, identify uncovered work, and manage exceptions. [Methodology](logistics-optimization/README.md). |
+| [06 — Operational cost analysis](budget-cost-control/index.html) | Budget variance, forecast labor cost, margin, and staffing guardrails. [Methodology](budget-cost-control/README.md). |
+| [07 — 30-60-90 day management plan](leadership-plan/index.html) | Track onboarding deliverables, accountability, and execution. [Plan](leadership-plan/README.md). |
 | [Leadership experience](case-studies/02-leadership-experience.md) | Examples of workforce leadership, dispatch coordination, district performance and quality assurance. |
 
 ## Management background
@@ -42,7 +42,7 @@ My approach is straightforward: define the performance standard, identify the ga
 
 ## How to explore
 
-Open the dashboard or workforce model in a browser for interactive demonstrations. No installation or network access is required. Review the [KPI analysis](case-studies/01-kpi-analysis.md), [data dictionary](data/data-dictionary.md) and [workforce methodology](workforce-planning/README.md) for assumptions and management decisions.
+Open the KPI dashboard, workforce model, pilot evaluation, dispatch model, cost forecast or leadership checklist in a browser for interactive demonstrations. No installation or network access is required. Review the [KPI analysis](case-studies/01-kpi-analysis.md), [data dictionary](data/data-dictionary.md) and [workforce methodology](workforce-planning/README.md) for assumptions and management decisions.
 
 ## Data integrity
 
@@ -50,5 +50,5 @@ The portfolio's business scenarios, datasets, targets, costs and proposed result
 
 ## Reproduction
 
-Run `node tests/dashboard-test.cjs` and `node tests/workforce-test.cjs` to check the calculations and core logic. These are offline logic tests, not a full browser test. The dashboard source dataset is in `data/`; the workforce defaults and methodology are documented in `workforce-planning/`.
+Run `node tests/dashboard-test.cjs`, `node tests/workforce-test.cjs` and `node tests/management-models-test.cjs` to check the calculations and core logic. These are offline logic tests, not a full browser test. The dashboard source dataset is in `data/`; the workforce defaults and methodology are documented in `workforce-planning/`.
 

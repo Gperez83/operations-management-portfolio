@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict'),M=require('../assets/management-models.js');
+const d=M.dispatch([{name:'North',demand:18,routes:2},{name:'Central',demand:12,routes:3},{name:'South',demand:18,routes:3}],6);
+assert.equal(d.gap,6);assert.equal(d.newGap,0);assert.equal(d.moves,1);assert.deepEqual(d.proposed.map(z=>z.routes),[3,2,3]);
+const shortage=M.dispatch([{name:'A',demand:20,routes:1},{name:'B',demand:20,routes:1},{name:'C',demand:20,routes:1}],6);assert.equal(shortage.newGap,42);assert.equal(shortage.moves,0);
+assert.equal(M.dispatch([{name:'A',demand:2,routes:0},{name:'B',demand:0,routes:0},{name:'C',demand:1,routes:0}],6).newGap,3);
+const f=M.cost({revenue:292000,staffed:4400,rate:19.5,other:142000,required:4580,orders:11250});assert.equal(f.labor,85800);assert.equal(f.expense,227800);assert.equal(f.profit,64200);assert.ok(f.coverage>=.95);
+assert.equal(M.cost({revenue:0,staffed:0,rate:10,other:0,required:0,orders:0}).margin,null);
+const x={orders:3850,onTime:3680,required:1590,staffed:1530,surveys:230,positive:210,revenue:99000,labor:29400,incidents:12,reviewed:12,comparable:true,safety:true};
+assert.equal(M.pilotGate(x).pass,true);assert.equal(M.pilotGate({...x,safety:false}).pass,false);assert.equal(M.pilotGate({...x,onTime:4000}).valid,false);assert.equal(M.pilotGate({...x,reviewed:11}).pass,false);
+assert.equal(M.pilotGate({...x,incidents:0,reviewed:0}).pass,true);
+console.log('PASS: dispatch route conservation and capacity, cost forecast, pilot checks and invalid inputs.');

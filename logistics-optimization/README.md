@@ -1,5 +1,9 @@
 # Logistics optimization | Dispatch capacity and exception handling
 
+[Open the interactive dispatch model](index.html).
+
+**Experience foundation:** At Recall Information Management, I coordinated 2 dispatchers, 17 drivers and 7 field personnel across multi-site projects. The following capacity model is a fictional example, not company data.
+
 **Simulated dispatch scenario.** A service team must complete 48 work orders in three geographic zones. Each order requires one vehicle stop; each available route can realistically support six stops per shift under the assumed conditions.
 
 | Zone | Work orders | Initially assigned routes | Capacity | Uncovered stops |
@@ -29,3 +33,6 @@ The model illustrates a reduction from six uncovered stops to zero with no addit
 
 ## Measures
 Track on-time completion, stops per route, route utilization, exception aging and customer escalations. Review any labor, travel and service tradeoffs before adopting the plan.
+
+## Model methodology
+The interactive model enumerates all three-zone distributions of the existing routes, minimizes uncovered work, then minimizes transfers among equally effective allocations. It does not account for geography, time windows, driver eligibility or vehicle constraints. Validate these before execution.
